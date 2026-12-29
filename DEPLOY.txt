@@ -1,0 +1,3 @@
+Deploy this complete folder to Vercel.
+
+Keep index.html, vercel.json, and the assets folder together at the deployment root. Do not deploy index.html by itself; it now loads its 3D files from /assets.
